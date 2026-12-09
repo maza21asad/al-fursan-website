@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Al Fursan Equestrian Academy, Dhaka">
 <meta property="og:description" content="Horse riding and archery training in Dhaka, for beginners and experienced riders.">
-<meta property="og:image" content="images/grass.jpg">
+<meta property="og:image" content="images/hero.jpg">
 <link rel="icon" href="images/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,7 @@ section{padding:72px 0}
 .btn.ghost{background:transparent;color:#F6F1E4}
 .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
 /* hero */
-.hero{position:relative;min-height:100svh;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;color:#F6F1E4;background:#0E2217 url(images/grass.jpg) center/cover;padding:0}
+.hero{position:relative;min-height:100svh;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;color:#F6F1E4;background:#0E2217 url(images/hero.jpg) center/cover;padding:0}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,23,.55) 0%,rgba(14,34,23,.15) 35%,rgba(14,34,23,.92) 100%)}
 .top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;z-index:2}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#F6F1E4}
@@ -104,6 +104,22 @@ body.pg .hero::before,body.pg .hero .wrap,body.pg .home{display:none}
 .g3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .note{color:var(--muted);max-width:54ch}
 .view .btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+
+/* one width for everything: nav, hero, sections, footer */
+:root{--max:1080px;--pad:22px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.top{padding-left:max(var(--pad),calc((100% - var(--max))/2 + var(--pad)));padding-right:max(var(--pad),calc((100% - var(--max))/2 + var(--pad)))}
+/* hero: text on the right, rider on the left. Change --hero-pos if the new photo needs it */
+.hero{background-position:var(--hero-pos,30% center)}
+.hero .wrap{display:flex;justify-content:flex-end}
+.hero .copy{width:100%}
+@media (min-width:900px){
+.hero{justify-content:center}
+.hero .wrap{padding-bottom:0}
+.hero .copy{width:min(520px,46%)}
+.hero::before{background:linear-gradient(270deg,rgba(14,34,23,.9) 0%,rgba(14,34,23,.55) 45%,rgba(14,34,23,0) 80%),linear-gradient(180deg,rgba(14,34,23,.5) 0%,rgba(14,34,23,0) 25%,rgba(14,34,23,.5) 100%)}
+.hero h1{font-size:clamp(3rem,5vw,4.6rem);max-width:none}
+}
 </style>
 </head>
 <body>
@@ -112,7 +128,7 @@ body.pg .hero::before,body.pg .hero .wrap,body.pg .home{display:none}
     <a class="brand" href="#"><img src="images/logo.jpg" alt="Al Fursan Equestrian Academy logo"><span>Al Fursan</span></a>
     <button class="menu" aria-expanded="false" aria-controls="mn">Menu</button><div class="panel" id="mn"><a href="#">Home</a><a href="#riding">Riding lessons</a><a href="#archery">Archery</a><a href="#trails">Trail rides</a><a href="#groups">Group visits</a><a href="#gallery">Gallery</a><a href="#visit">Contact</a></div>
   </div>
-  <div class="wrap">
+  <div class="wrap"><div class="copy">
     <h1>Learn to ride. Learn to shoot.</h1>
     <p class="lead">Horse riding and archery training in Dhaka, for beginners and experienced riders.</p>
     <div class="cta">
@@ -120,7 +136,7 @@ body.pg .hero::before,body.pg .hero .wrap,body.pg .home{display:none}
       <a class="btn ghost" href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us on Facebook</a>
     </div>
     <p class="proof">7.3K people follow us on Facebook, and every reviewer recommends us.</p>
-  </div>
+  </div></div>
 </header>
 
 <section id="experiences" class="home">
