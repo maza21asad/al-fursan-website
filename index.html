@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al Fursan Equestrian Academy, Dhaka</title>
+<meta name="description" content="Al Fursan Equestrian Academy in Dhaka: horse riding lessons, archery training, guided trail rides, joy rides, horse feeding, photo sessions and school or college group visits.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Al Fursan Equestrian Academy, Dhaka">
+<meta property="og:description" content="Horse riding and archery training in Dhaka, for beginners and experienced riders.">
+<meta property="og:image" content="images/grass.jpg">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F1E4;--ink:#14301F;--muted:#4b5b50;--card:#FFFBF1;--gold:#7C612C;--line:rgba(20,48,31,.2);--green:#14301F;--green2:#1D4631;--ivory:#F6F1E4;--sand:#C9A961;--serif:"Cormorant Garamond",Georgia,serif;--sans:Jost,system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E2217;--ink:#F6F1E4;--muted:#B9C3B7;--card:#14301F;--gold:#C9A961;--line:rgba(246,241,228,.2);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E2217;--ink:#F6F1E4;--muted:#B9C3B7;--card:#14301F;--gold:#C9A961;--line:rgba(246,241,228,.2);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);padding-bottom:76px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:.6rem}
+h3{font-size:1.55rem;margin:.9rem 0 .2rem}
+p{margin:0 0 1rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.btn{display:inline-block;padding:14px 24px;border-radius:3px;font-weight:500;text-decoration:none;border:1.5px solid var(--sand);background:var(--sand);color:#14301F;font-size:1rem;cursor:pointer;font-family:var(--sans)}
+.btn.ghost{background:transparent;color:#F6F1E4}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+/* hero */
+.hero{position:relative;min-height:100svh;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;color:#F6F1E4;background:#0E2217 url(images/grass.jpg) center/cover;padding:0}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,23,.55) 0%,rgba(14,34,23,.15) 35%,rgba(14,34,23,.92) 100%)}
+.top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#F6F1E4}
+.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.top a.t{color:#F6F1E4;font-size:.95rem}
+.hero .wrap{position:relative;z-index:1;padding-bottom:56px;animation:rise 1s ease-out both}
+.hero h1{font-size:clamp(2.7rem,10vw,5.6rem);max-width:12ch;margin-bottom:1rem;text-wrap:balance}
+.hero p.lead{font-size:1.15rem;max-width:34ch;color:#EDE6D3}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:1.6rem 0 1.4rem}
+.proof{font-size:.95rem;color:#D9D2BE;margin:0}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero .wrap{animation:none}html{scroll-behavior:auto}}
+/* experiences */
+.lede{max-width:46ch;color:var(--muted);margin-bottom:2rem}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card div{padding:4px 20px 22px}
+.card.big{grid-column:1/-1}
+.card.big img{aspect-ratio:16/8}
+.card p{margin:0;color:var(--muted)}
+.also{margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted)}
+/* group visits */
+.dark{background:var(--green);color:#F6F1E4}
+.split{display:grid;gap:36px;grid-template-columns:1fr}
+@media (min-width:860px){.split{grid-template-columns:1fr 1fr;align-items:center}}
+.dark p{color:#D9D2BE}
+.dark .photo{width:100%;aspect-ratio:16/10;object-fit:cover}
+form{display:grid;gap:12px;margin-top:1.4rem}
+label{font-size:.95rem;color:#EDE6D3;display:grid;gap:5px}
+input,select{font:inherit;padding:12px;border:1px solid rgba(246,241,228,.35);background:rgba(246,241,228,.08);color:#F6F1E4;border-radius:3px;width:100%}
+input::placeholder{color:#a9b5a8}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.small{font-size:.85rem;color:#B9C3B7}
+/* gallery */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.gal .w{grid-column:1/-1}
+@media (min-width:760px){.gal{grid-template-columns:2fr 1fr 1fr}.gal .w{grid-column:auto;grid-row:span 2}.gal .w img{aspect-ratio:auto}}
+/* safe */
+.care{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.care p{font-family:var(--serif);font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.25;max-width:26ch;margin:0}
+/* visit */
+dl{display:grid;gap:14px;margin:1.4rem 0 0}
+dt{color:var(--gold);font-weight:500}
+dd{margin:0}
+footer{padding:28px 0 36px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:#0E2217;z-index:5;border-top:1px solid rgba(201,169,97,.4)}
+.bar a{flex:1;text-align:center;padding:13px 8px;font-weight:500;text-decoration:none;border-radius:3px;border:1.5px solid #C9A961;color:#F6F1E4}
+.bar a.p{background:#C9A961;color:#14301F}
+@media (min-width:900px){.bar{display:none}body{padding-bottom:0}}
+
+.top{position:fixed;z-index:6;background:rgba(14,34,23,.92);backdrop-filter:blur(8px);padding:calc(10px + env(safe-area-inset-top,0px)) 22px 10px}
+.menu{background:none;border:1.5px solid var(--sand);color:#F6F1E4;padding:8px 14px;border-radius:3px;font:inherit;cursor:pointer}
+.panel{display:none;position:absolute;top:100%;left:0;right:0;background:#0E2217;padding:6px 22px 16px;flex-direction:column;border-bottom:1px solid rgba(201,169,97,.4)}
+.panel.open{display:flex}
+.panel a{padding:12px 0;color:#F6F1E4;text-decoration:none;border-bottom:1px solid rgba(246,241,228,.12)}
+@media (min-width:900px){.menu{display:none}.panel{display:flex;position:static;flex-direction:row;gap:22px;padding:0;background:none;border:0}.panel a{border:0;padding:0;font-size:.95rem}}
+body.pg .hero{min-height:0;height:0;background:none}
+body.pg .hero::before,body.pg .hero .wrap,body.pg .home{display:none}
+.view{display:none;padding:110px 0 56px}
+.view.on{display:block}
+.vt{font-size:clamp(2.5rem,8vw,4.4rem);margin-bottom:.8rem}
+.vhero{width:100%;aspect-ratio:16/9;object-fit:cover;margin:1.4rem 0 2.2rem}
+.ticks{padding:0;list-style:none;display:grid;gap:14px;max-width:54ch;margin:1rem 0 2.2rem}
+.ticks li{border-left:3px solid var(--gold);padding-left:14px}
+.g3{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:2.2rem}
+.g3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.note{color:var(--muted);max-width:54ch}
+.view .btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="top">
+    <a class="brand" href="#"><img src="images/logo.jpg" alt="Al Fursan Equestrian Academy logo"><span>Al Fursan</span></a>
+    <button class="menu" aria-expanded="false" aria-controls="mn">Menu</button><div class="panel" id="mn"><a href="#">Home</a><a href="#riding">Riding lessons</a><a href="#archery">Archery</a><a href="#trails">Trail rides</a><a href="#groups">Group visits</a><a href="#gallery">Gallery</a><a href="#visit">Contact</a></div>
+  </div>
+  <div class="wrap">
+    <h1>Learn to ride. Learn to shoot.</h1>
+    <p class="lead">Horse riding and archery training in Dhaka, for beginners and experienced riders.</p>
+    <div class="cta">
+      <a class="btn" href="tel:01748402478">Call 01748-402478</a>
+      <a class="btn ghost" href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us on Facebook</a>
+    </div>
+    <p class="proof">7.3K people follow us on Facebook, and every reviewer recommends us.</p>
+  </div>
+</header>
+
+<section id="experiences" class="home">
+  <div class="wrap">
+    <h2>Six ways to spend a day with the horses</h2>
+    <p class="lede">Come for a lesson, a ride with friends, or a photo session. Our team will guide you through each one.</p>
+    <div class="grid">
+      <article class="card big"><img src="images/city.jpg" alt="Rider on a black horse in the arena" loading="lazy"><div><h3>Horse riding lessons</h3><p>Structured training for beginners and experienced riders, in an arena surrounded by greenery.</p></div></article>
+      <article class="card"><img src="images/archgirls.jpg" alt="Students drawing bows" loading="lazy"><div><h3>Archery training</h3><p>Professional archery coaching for beginners and experienced learners.</p></div></article>
+      <article class="card"><img src="images/trail.jpg" alt="Guided group trail ride on a sandy path" loading="lazy"><div><h3>Guided group trail rides</h3><p>Gentle horses and an experienced guide with you at all times.</p></div></article>
+      <article class="card"><img src="images/whitehorse.jpg" alt="Rider on a white horse at sunset" loading="lazy"><div><h3>Joy rides</h3><p>A short, happy ride for kids and adults.</p></div></article>
+      <article class="card"><img src="images/bonding.jpg" alt="Girl bonding with a horse at the stable" loading="lazy"><div><h3>Horse feeding</h3><p>Meet the horses up close and feed them.</p></div></article>
+      <article class="card"><img src="images/signature.jpg" alt="Black and white portrait with a horse" loading="lazy"><div><h3>Photo and video sessions</h3><p>Portraits and videos with the horses, shot at the academy.</p></div></article>
+    </div>
+    <p class="also">We also offer stable rental and host outdoor events on our grounds. Read more about <a href="#riding">riding lessons</a>, <a href="#archery">archery</a> and <a href="#trails">trail rides</a>.</p>
+  </div>
+</section>
+
+<section class="care home">
+  <div class="wrap">
+    <p>New to riding? You’re in good hands.</p>
+    <p style="font-family:var(--sans);font-size:1.05rem;color:var(--muted);margin-top:1rem;max-width:46ch">Our beginner rides pair calm horses with clear instructions and a guide beside you, so you can build confidence without feeling overwhelmed.</p>
+  </div>
+</section>
+
+<section class="dark home" id="groups">
+  <div class="wrap split">
+    <div>
+      <h2>School, college and university trips</h2>
+      <p>Bring your class, club or batch for a day out. Groups can try riding, archery and horse feeding together.</p>
+      <form id="gf">
+        <label>Your name<input name="n" required autocomplete="name"></label>
+        <label>School, college or university<input name="o" required></label>
+        <div class="row">
+          <label>Preferred date<input type="date" name="d"></label>
+          <label>Group size<input type="number" name="g" min="1" placeholder="e.g. 30"></label>
+        </div>
+        <label>Phone<input name="p" type="tel" required autocomplete="tel"></label>
+        <button class="btn" type="submit">Send group request</button>
+        <p class="small" style="margin:0">Opens your email app with the request filled in.</p>
+      </form>
+    </div>
+    <img class="photo" src="images/group.jpg" alt="A student group photo at the academy" loading="lazy">
+  </div>
+</section>
+
+<section id="gallery" class="home">
+  <div class="wrap">
+    <h2>Life at the academy</h2>
+    <p class="lede">Golden evenings, open sand and plenty of arrows.</p>
+    <div class="gal">
+      <div class="w"><img src="images/sunset.jpg" alt="Rider cantering at sunset" loading="lazy"></div>
+      <img src="images/training.jpg" alt="Riding training session" loading="lazy">
+      <img src="images/archgroup.jpg" alt="Archery line-up" loading="lazy">
+      <img src="images/archman.jpg" alt="Archer at full draw" loading="lazy">
+      <img src="images/grass.jpg" alt="Rider on a black horse in tall grass" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="home" style="border-top:1px solid var(--line)">
+  <div class="wrap split">
+    <div>
+      <h2>Visit us in Dhaka</h2>
+      <p class="lede">Message or call to book a lesson, a ride or a group visit.</p>
+      <div class="cta"><a class="btn" style="color:#14301F" href="tel:01748402478">Call 01748-402478</a><a class="btn" style="background:transparent;color:var(--ink);border-color:var(--ink)" href="mailto:alfursanequestrian@gmail.com">Email us</a></div>
+    </div>
+    <dl>
+      <div><dt>Address</dt><dd>Sunvalley Abashon, Bir Muktijodhha Avenue Road, Swadesh Properties Ltd, Dhaka 1212 <a href="https://www.google.com/maps/search/?api=1&query=Al+Fursan+Equestrian+Academy+Dhaka" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:01748402478">01748-402478</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:alfursanequestrian@gmail.com">alfursanequestrian@gmail.com</a></dd></div>
+      <div><dt>Social</dt><dd><a href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/alfursan_academy" target="_blank" rel="noopener">Instagram @alfursan_academy</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<main class="view" id="v-riding"><div class="wrap"><h1 class="vt">Horse riding lessons</h1><p class="lede">Structured lessons for beginners and experienced riders, in an open arena surrounded by greenery.</p><img class="vhero" src="images/city.jpg" alt="Rider on a black horse in the arena"><h2>What to expect</h2><ul class="ticks"><li>Lessons for beginners and for riders who want to improve.</li><li>Friendly, well-trained horses, and instructors who give you their attention.</li><li>A calm place close to Dhaka to practise, away from the traffic.</li></ul><div class="g3"><img src="images/training.jpg" alt="Riding training session" loading="lazy"><img src="images/sunset.jpg" alt="Rider cantering at sunset" loading="lazy"><img src="images/grass.jpg" alt="Rider on a black horse in tall grass" loading="lazy"></div><p class="note">Lesson fees, schedules and the next intake dates aren’t listed online yet. Call or message the academy to ask.</p><div class="cta"><a class="btn" style="color:#14301F" href="tel:01748402478">Call 01748-402478</a><a class="btn o" href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us on Facebook</a></div><p><a href="#experiences">See all experiences</a></p></div></main>
+<main class="view" id="v-archery"><div class="wrap"><h1 class="vt">Archery training</h1><p class="lede">Professional archery training for beginners and experienced learners, on open grounds.</p><img class="vhero" src="images/archgroup.jpg" alt="Archery line-up at the academy"><h2>What to expect</h2><ul class="ticks"><li>Coaching for new archers and for people who already shoot.</li><li>Attentive instructors, as visitors say in their reviews.</li><li>Good for a group: archery is a favourite on school and college visits.</li></ul><div class="g3"><img src="images/archgirls.jpg" alt="Students drawing bows" loading="lazy"><img src="images/archman.jpg" alt="Archer at full draw" loading="lazy"><img src="images/group.jpg" alt="Student group at the academy" loading="lazy"></div><p class="note">Equipment, age limits and session lengths aren’t listed online yet. Call or message the academy to ask.</p><div class="cta"><a class="btn" style="color:#14301F" href="tel:01748402478">Call 01748-402478</a><a class="btn o" href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us on Facebook</a></div><p><a href="#experiences">See all experiences</a></p></div></main>
+<main class="view" id="v-trails"><div class="wrap"><h1 class="vt">Guided group trail rides</h1><p class="lede">Beginner-friendly rides through the trails, with an experienced guide beside you the whole way.</p><img class="vhero" src="images/trail.jpg" alt="Guided trail ride on a sandy path"><h2>What to expect</h2><ul class="ticks"><li>Gentle, friendly horses that suit first-time riders.</li><li>Disciplined group riding with clear instructions along the way.</li><li>Want something shorter? Joy rides for kids and adults, and horse feeding, are also on offer.</li></ul><div class="g3"><img src="images/whitehorse.jpg" alt="Rider on a white horse at sunset" loading="lazy"><img src="images/bonding.jpg" alt="Girl bonding with a horse" loading="lazy"><img src="images/sunset.jpg" alt="Rider cantering at sunset" loading="lazy"></div><p class="note">Ride lengths, group sizes and prices aren’t listed online yet. Call or message the academy to ask.</p><div class="cta"><a class="btn" style="color:#14301F" href="tel:01748402478">Call 01748-402478</a><a class="btn o" href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us on Facebook</a></div><p><a href="#experiences">See all experiences</a></p></div></main>
+<footer><div class="wrap">Website concept for Al Fursan Equestrian Academy. Photos and details come from the academy’s public social media pages.</div></footer>
+
+<nav class="bar" aria-label="Quick contact"><a class="p" href="tel:01748402478">Call now</a><a href="https://www.facebook.com/share/1c8HBTyFce/" target="_blank" rel="noopener">Message us</a></nav>
+
+<script>
+document.getElementById('gf').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target,v=function(k){return f.elements[k].value||'-'};
+  var body='Name: '+v('n')+'\nInstitution: '+v('o')+'\nPreferred date: '+v('d')+'\nGroup size: '+v('g')+'\nPhone: '+v('p');
+  location.href='mailto:alfursanequestrian@gmail.com?subject='+encodeURIComponent('Group visit request')+'&body='+encodeURIComponent(body);
+});
+document.addEventListener('DOMContentLoaded',function(){});
+var mb=document.querySelector('.menu'),pn=document.getElementById('mn'),T={riding:'Horse riding lessons',archery:'Archery training',trails:'Guided trail rides'};
+mb.addEventListener('click',function(){var o=pn.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+function route(){var h=location.hash.slice(1),b=document.body;
+document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x.id==='v-'+h)});
+pn.classList.remove('open');mb.setAttribute('aria-expanded','false');
+if(T[h]){b.classList.add('pg');document.title=T[h]+' | Al Fursan Equestrian Academy';scrollTo(0,0)}
+else{b.classList.remove('pg');document.title='Al Fursan Equestrian Academy, Dhaka';var el=h&&document.getElementById(h);if(el)el.scrollIntoView();else if(!h)scrollTo(0,0)}}
+pn.addEventListener('click',function(e){if(e.target.tagName==='A'){pn.classList.remove('open');if(e.target.getAttribute('href')===location.hash||(e.target.getAttribute('href')==='#'&&!location.hash))route()}});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
