@@ -10,37 +10,42 @@ Open the folder in VS Code, install the **Live Server** extension, then right-cl
 
 ```
 index.html     all pages (home, riding lessons, archery, trail rides) in one file
-images/        every photo used on the site
+images/        every photo, the logo and the hero video
 ```
 
 Pages are switched with the URL hash: `#riding`, `#archery`, `#trails`. Home sections: `#experiences`, `#groups`, `#gallery`, `#visit`.
 
-## Replacing photos
+## Hero video
 
-Save the new photo into `images/` **with the same file name** and every place that uses it updates. All images are cropped to fit with `object-fit: cover`, so keep the subject near the middle.
+- `images/hero.mp4`: silent looping background (H.264, 1280 wide, about 3 MB). It is the supplied video with the opening title card and black gap trimmed off.
+- `images/hero-poster.jpg`: still image shown while the video loads, to people who prefer reduced motion, and in link previews.
+- To change it, replace both files with the same names. Keep the video muted and under about 5 MB so phones load it quickly.
+- Visitors can pause it with the button in the corner.
 
-| File | Used for | Suggested size |
-|---|---|---|
-| `hero.jpg` | Home hero background, link preview | 1920x1080 or larger, landscape. Rider on the left third, calm space on the right for the text |
-| `logo.jpg` | Logo in the menu bar and browser tab | 512x512, square |
-| `city.jpg` | Riding lessons card and page header | 1600x800 (2:1) |
-| `archgirls.jpg` | Archery card | 1200x900 (4:3) |
-| `trail.jpg` | Trail rides card and page header | 1200x900 (4:3) |
-| `whitehorse.jpg` | Joy rides card | 1200x900 (4:3) |
-| `bonding.jpg` | Horse feeding card | 1200x900 (4:3) |
-| `signature.jpg` | Photo sessions card | 1200x900 (4:3) |
-| `group.jpg` | Group visits section, archery page | 1400x875 (16:10) |
-| `sunset.jpg` | Large gallery tile, riding and trail pages | 1400x1200 or larger |
-| `training.jpg`, `grass.jpg` | Gallery, riding page | 1200x900 (4:3) |
-| `archgroup.jpg`, `archman.jpg` | Gallery, archery page | 1200x900 (4:3) |
+## Photos
 
-Export as JPG at about 80% quality and keep each file under 300 KB so the site stays fast on phones.
+Every photo is used with `object-fit: cover`, so it is cropped to fit its frame. Some photos have a focus point set inline with `style="object-position: ..."` in `index.html`. If a face is cut off after you swap a photo, adjust that value.
 
-If the rider in the new hero photo is cut off, change `--hero-pos` in the `.hero` rule (for example `20% center`).
+| File | Used for |
+|---|---|
+| `logo.jpg` | Menu bar, footer, browser tab icon (square, 512x512 ideal) |
+| `riding-sunset.jpg` | Riding lessons card and page header |
+| `archery-line.jpg` | Archery card, archery page |
+| `archery-group.jpg` | Archery page header, gallery |
+| `night-ride.jpg` | Trail rides card and page header |
+| `child-rider.jpg` | Joy rides card, riding and trail pages |
+| `rider-cheering.jpg` | Horse feeding card, trail page |
+| `night-portrait.jpg` | Photo and video sessions card |
+| `group-visit.jpg` | Group visits section, archery page |
+| `sunset-instructor.jpg` | Gallery, riding and trail pages |
+| `rider-black-horse.jpg` | Gallery, riding page |
+| `white-horse-rearing.jpg`, `fire-night.jpg`, `flag.jpg` | Gallery (flag also on archery page) |
+
+Replace a file using the same name and every place that uses it updates. Export as JPG at about 80% quality, up to 1800 px wide.
 
 ## Layout width
 
-The menu bar, hero, every section and the footer share one width, set by `--max` and `--pad` at the end of the `<style>` block.
+The menu bar, sections and footer share one width, set by `--max` and `--pad` near the end of the `<style>` block.
 
 ## Deploy (Vercel)
 
@@ -56,5 +61,5 @@ Vercel's free Hobby plan is for non-commercial personal use. Host the finished s
 - `index.html` has `<meta name="robots" content="noindex">`. Remove it when the academy approves the site.
 - The footer says "Website concept". Update it for launch.
 - Confirm with the academy: prices, schedules, intake dates, hours, age limits, equipment.
-- After deploying, change the `og:image` URL in `<head>` to the full address (for example `https://your-site.vercel.app/images/hero.jpg`) so link previews show the photo.
-- Use the academy's photos publicly only with their permission.
+- After deploying, change the `og:image` URL in `<head>` to the full address (for example `https://your-site.vercel.app/images/hero-poster.jpg`) so link previews show the photo.
+- Use the academy's photos and video publicly only with their permission.
